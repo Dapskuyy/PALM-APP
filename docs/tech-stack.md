@@ -1,4 +1,4 @@
-# tech-stack.md — Aturan Main Teknologi SawitKu
+# tech-stack.md — Aturan Main Teknologi PALM
 
 > Dokumen ini adalah kontrak teknologi proyek. Jangan tambah dependency baru
 > tanpa diskusi tim dan update dokumen ini.

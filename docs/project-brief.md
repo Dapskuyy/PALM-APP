@@ -2,9 +2,9 @@
 
 ## Nama & Deskripsi Proyek
 
-**SawitKu** adalah aplikasi mobile berbasis Flutter yang memdigitalisasi pengelolaan kebun sawit dengan model koperasi. Aplikasi ini menghubungkan tiga pihak utama: PT (penentu harga beli), Pemilik Kebun (anggota koperasi), dan Mandor/TPS (petugas lapangan pencatat panen). Semua data mengalir secara realtime melalui Supabase sehingga setiap kilogram sawit yang dipanen di lapangan langsung tercatat di dashboard pemilik kebun.
+**PALM** adalah aplikasi mobile berbasis Flutter yang memdigitalisasi pengelolaan kebun sawit dengan model koperasi. Aplikasi ini menghubungkan tiga pihak utama: PT (penentu harga beli), Pemilik Kebun (anggota koperasi), dan Mandor/TPS (petugas lapangan pencatat panen). Semua data mengalir secara realtime melalui Supabase sehingga setiap kilogram sawit yang dipanen di lapangan langsung tercatat di dashboard pemilik kebun.
 
-Proyek ini lahir dari kebutuhan nyata: pencatatan panen sawit yang selama ini manual (buku tulis, WhatsApp) rentan hilang, tidak teraudit, dan tidak memberikan gambaran bisnis yang jelas kepada pemilik kebun. SawitKu mengubah proses tersebut menjadi alur digital yang transparan — mulai dari timbang truk di TPS, penghitungan upah pekerja, hingga prediksi kapan pohon perlu di-replanting.
+Proyek ini lahir dari kebutuhan nyata: pencatatan panen sawit yang selama ini manual (buku tulis, WhatsApp) rentan hilang, tidak teraudit, dan tidak memberikan gambaran bisnis yang jelas kepada pemilik kebun. PALM mengubah proses tersebut menjadi alur digital yang transparan — mulai dari timbang truk di TPS, penghitungan upah pekerja, hingga prediksi kapan pohon perlu di-replanting.
 
 ---
 

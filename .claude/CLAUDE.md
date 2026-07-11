@@ -1,4 +1,4 @@
-# SawitKu (PALM) — Project Memory for Claude Code
+# PALM — Project Memory for Claude Code
 
 ## Apa yang sedang kita bangun
 

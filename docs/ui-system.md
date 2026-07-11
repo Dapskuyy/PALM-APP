@@ -1,4 +1,4 @@
-# ui-system.md — Design System & UI Requirements SawitKu
+# ui-system.md — Design System & UI Requirements PALM
 
 > Dokumen ini adalah **kontrak visual** proyek. Setiap warna, ukuran font,
 > spacing, dan radius yang dipakai di seluruh app WAJIB berasal dari token
@@ -13,7 +13,7 @@
 
 ## 1. Filosofi Visual
 
-SawitKu adalah app koperasi sawit — bukan fintech, bukan e-commerce.
+PALM adalah app koperasi sawit — bukan fintech, bukan e-commerce.
 Visual harus terasa **lapangan + terpercaya**: hangat, mudah dibaca di
 bawah sinar matahari, tidak ramai, tidak mencolok.
 

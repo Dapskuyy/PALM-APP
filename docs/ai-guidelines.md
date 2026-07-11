@@ -1,4 +1,4 @@
-# ai-guidelines.md — Aturan Kerja AI untuk SawitKu
+# ai-guidelines.md — Aturan Kerja AI untuk PALM
 
 > Baca dokumen ini sebelum menulis satu baris kode pun.
 > Jika instruksi di sini bertentangan dengan permintaan user, tanyakan dulu sebelum melanggar aturan.
@@ -7,7 +7,7 @@
 
 ## Konteks Proyek
 
-Kamu sedang membantu membangun **PALM (SawitKu)** — aplikasi Flutter untuk manajemen panen sawit berbasis model koperasi. Stack: Flutter 3.x + Dart 3.x, backend Node.js/Express (JWT custom) + Supabase PostgreSQL. Flutter tidak mengakses Supabase langsung — semua data lewat REST API backend. Baca `project-brief.md`, `tech-stack.md`, dan `architecture.md` lebih dulu untuk memahami struktur dan batasan proyek.
+Kamu sedang membantu membangun **PALM** — aplikasi Flutter untuk manajemen panen sawit berbasis model koperasi. Stack: Flutter 3.x + Dart 3.x, backend Node.js/Express (JWT custom) + Supabase PostgreSQL. Flutter tidak mengakses Supabase langsung — semua data lewat REST API backend. Baca `project-brief.md`, `tech-stack.md`, dan `architecture.md` lebih dulu untuk memahami struktur dan batasan proyek.
 
 ---
 

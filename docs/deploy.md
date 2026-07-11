@@ -1,4 +1,4 @@
-# deploy.md — Build & Integrasi ke Smartphone (SawitKu)
+# deploy.md — Build & Integrasi ke Smartphone (PALM)
 
 > Dokumen ini khusus untuk **build APK Flutter dan pasang/test di HP Android**
 > (emulator maupun perangkat fisik) dan menyalakan backend Node.js supaya app

@@ -1,4 +1,4 @@
-# architecture.md — Peta Navigasi Kode PALM (SawitKu)
+# architecture.md — Peta Navigasi Kode PALM
 
 > **Status implementasi (6 Jul 2026)**: Kode Flutter yang sudah berjalan di `mobile/lib/`
 > saat ini masih struktur flat (`models/`, `services/`, `screens/`, `widgets/`, `utils/`),

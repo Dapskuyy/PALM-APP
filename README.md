@@ -1,4 +1,4 @@
-# SawitKu (PALM)
+# PALM
 
 Aplikasi mobile Flutter untuk manajemen panen kelapa sawit berbasis model
 koperasi. Menghubungkan tiga pihak: **PT/Admin** (set harga TBS & tarif

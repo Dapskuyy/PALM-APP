@@ -1,4 +1,4 @@
-# Product Requirements Document — SawitKu
+# Product Requirements Document — PALM
 ### Aplikasi Manajemen Panen Sawit Berbasis Model Koperasi
 
 | Field | Detail |
@@ -77,7 +77,7 @@ Dalam model koperasi, masalah ini lebih kompleks lagi karena satu Pemilik bisa m
 
 ## 3. Model Bisnis — Cara Kerja Koperasi
 
-Ini adalah inti cara berpikir sistem. Berbeda dari aplikasi timbangan biasa, SawitKu dirancang dengan logika koperasi:
+Ini adalah inti cara berpikir sistem. Berbeda dari aplikasi timbangan biasa, PALM dirancang dengan logika koperasi:
 
 ```
 PT / Admin Koperasi
